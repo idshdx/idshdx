@@ -45,3 +45,7 @@ desktop.ini
 *.swp
 *.swo
 *~
+
+# JetBrains
+.idea/
+*.iml
