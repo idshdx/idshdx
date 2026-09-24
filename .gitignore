@@ -1,0 +1,47 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+!.env.*.example
+!.env.sample
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+debug.log*
+
+# Dependencies
+node_modules/
+vendor/
+venv/
+.venv/
+__pycache__/
+
+# Build outputs
+dist/
+build/
+out/
+target/
+
+# IDE / Editor
+.vscode/
+.idea/
+.agentbridge/
+.ai/
+.junie/
+.kiro/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Cryptomator
+.cryptomator/
+
+# Misc
+*.swp
+*.swo
+*~
